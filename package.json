@@ -37,9 +37,9 @@
     "ci": "tsc --noEmit && vitest run && next build"
   },
   "dependencies": {
-    "@sodax/dapp-kit": "^2.2.0",
+    "@sodax/dapp-kit": "^2.3.0",
     "@sodax/sdk": "^2.2.0",
-    "@sodax/wallet-sdk-react": "^2.2.0",
+    "@sodax/wallet-sdk-react": "^2.3.0",
     "@tanstack/react-query": "^5.90.2",
     "next": "^16.4.3",
     "react": "^19.0.0",
